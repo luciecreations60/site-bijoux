@@ -39,13 +39,36 @@ body {
   font-family: var(--font-body);
   font-weight: 300;
   color: var(--ink);
-  background:
-    radial-gradient(120% 80% at 100% 0%, rgba(122, 143, 153, 0.18), transparent 55%),
-    radial-gradient(90% 70% at 0% 100%, rgba(79, 111, 102, 0.12), transparent 50%),
-    linear-gradient(165deg, #f4f7f6 0%, var(--pearl) 45%, #ebe6df 100%);
+  background-color: #e8ebe4;
+  background-image:
+    radial-gradient(ellipse 90% 70% at 8% 12%, rgba(168, 137, 92, 0.16), transparent 52%),
+    radial-gradient(ellipse 80% 60% at 92% 8%, rgba(122, 143, 153, 0.22), transparent 50%),
+    radial-gradient(ellipse 70% 55% at 78% 88%, rgba(79, 111, 102, 0.2), transparent 55%),
+    radial-gradient(ellipse 55% 45% at 18% 78%, rgba(196, 169, 119, 0.14), transparent 50%),
+    linear-gradient(155deg, #dfe8e3 0%, #ebe6dc 38%, #e4ebe7 68%, #e8e2d6 100%);
   background-attachment: fixed;
   line-height: 1.6;
   min-height: 100vh;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.45;
+  background-image:
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E"),
+    radial-gradient(circle at 30% 40%, rgba(255, 255, 255, 0.08), transparent 40%);
+  background-size: 180px 180px, auto;
+  mix-blend-mode: soft-light;
+}
+
+body > * {
+  position: relative;
+  z-index: 1;
 }
 
 img {
@@ -90,7 +113,7 @@ select {
 
 .site-header.is-scrolled,
 .site-header.solid {
-  background: rgba(251, 252, 252, 0.86);
+  background: rgba(236, 240, 236, 0.88);
   backdrop-filter: blur(14px);
   box-shadow: 0 1px 0 var(--line);
 }
@@ -427,14 +450,16 @@ select {
   overflow: hidden;
   border-radius: var(--radius);
   color: var(--ink);
-  background: rgba(251, 252, 252, 0.55);
+  background: linear-gradient(165deg, rgba(245, 242, 235, 0.75), rgba(228, 235, 230, 0.7));
 }
 
 .collection-tile-media {
   position: relative;
   aspect-ratio: 1 / 1;
   width: 100%;
-  background: var(--pearl-deep);
+  background:
+    radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.55), transparent 62%),
+    linear-gradient(160deg, #e7ece8, #e4ddd2);
   overflow: hidden;
 }
 
@@ -598,14 +623,16 @@ select {
   display: block;
   color: inherit;
   cursor: pointer;
-  background: rgba(251, 252, 252, 0.72);
+  background:
+    linear-gradient(160deg, rgba(251, 252, 252, 0.78), rgba(232, 236, 230, 0.72));
   padding: 1.5rem 1.25rem;
   min-height: 10rem;
   transition: background 0.35s var(--ease), transform 0.35s var(--ease);
+  border: 1px solid rgba(79, 111, 102, 0.08);
 }
 
 .stone-item:hover {
-  background: var(--white);
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.92), rgba(236, 240, 234, 0.88));
 }
 
 .stone-item h3 {
