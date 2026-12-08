@@ -1,0 +1,8 @@
+node_modules/
+.chrome-capture-profile/
+_source-scan/
+screenshots/
+package-lock.json
+*.log
+.DS_Store
+Thumbs.db

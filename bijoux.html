@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bracelets — Lucie Créations</title>
+    <meta
+      name="description"
+      content="Catalogue des bracelets Lucie Créations : pierres semi-précieuses, prix et photos réelles."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header solid">
+      <div class="nav-inner">
+        <a class="brand-mark" href="index.html">Lucie <span>Créations</span></a>
+        <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="bijoux.html" aria-current="page">Bijoux</a></li>
+          <li><a href="pierres.html">Pierres</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <section class="section page-hero">
+        <div class="section-head reveal">
+          <span class="eyebrow">Catalogue</span>
+          <h1>Bracelets de l’atelier</h1>
+          <p>
+            Photos et compositions réelles Lucie Créations. Prix tels qu’indiqués sur le site actuel.
+            Pour commander, utilisez la page Contact.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 0">
+        <div class="product-gallery reveal" id="galerie">
+          <a class="product-card-link" href="#labradorite-lune">
+            <img src="assets/products/labradorite-pierre-de-lune-6mm.jpg" alt="Bracelet labradorite et pierre de lune" width="800" height="800" />
+            <h3>Labradorite &amp; pierre de lune</h3>
+            <p>Perles 6 mm · Argent 925</p>
+            <span class="price">15&nbsp;€</span>
+          </a>
+          <a class="product-card-link" href="#triple-protection">
+            <img src="assets/products/triple-protection-6mm.jpg" alt="Bracelet triple protection" width="800" height="800" />
+            <h3>Triple protection</h3>
+            <p>Œil de faucon, œil de tigre, tourmaline</p>
+            <span class="price">15&nbsp;€</span>
+          </a>
+          <a class="product-card-link" href="#7-chakras">
+            <img src="assets/products/7-chakras-6mm.jpg" alt="Bracelet 7 chakras" width="800" height="800" />
+            <h3>7 chakras</h3>
+            <p>Perles 6 mm · composition complète</p>
+            <span class="price">20&nbsp;€</span>
+          </a>
+          <a class="product-card-link" href="#amethyste-argent">
+            <img src="assets/products/amethyste-argent-4mm.jpg" alt="Bracelet améthyste argent" width="800" height="800" />
+            <h3>Améthyste &amp; argent 925</h3>
+            <p>Perles 4 mm</p>
+            <span class="price">15&nbsp;€</span>
+          </a>
+          <a class="product-card-link" href="#couple-lave-howlite">
+            <img src="assets/products/couple-lave-howlite.jpg" alt="Bracelets couple lave et howlite" width="800" height="800" />
+            <h3>Duo couple lave &amp; howlite</h3>
+            <p>Perles 4 et 6 mm</p>
+            <span class="price">15&nbsp;€</span>
+          </a>
+          <a class="product-card-link" href="#grenat">
+            <img src="assets/products/grenat-6mm.jpg" alt="Bracelet grenat" width="800" height="800" />
+            <h3>Grenat</h3>
+            <p>Perles 6 mm · acier</p>
+            <span class="price">12&nbsp;€</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" id="liste">
+        <div class="section-head reveal">
+          <span class="eyebrow">Détail</span>
+          <h2>Toute la sélection bracelets</h2>
+          <p>Noms, pierres et tarifs repris de votre collection.</p>
+        </div>
+        <div class="product-list reveal" data-product-list>
+          <!-- Rempli par js/catalog.js depuis data/products.json -->
+          <article class="product-row" id="labradorite-lune">
+            <img src="assets/products/labradorite-pierre-de-lune-6mm.jpg" alt="Bracelet labradorite et pierre de lune" width="400" height="400" />
+            <div>
+              <h3>Labradorite &amp; pierre de lune</h3>
+              <p>Labradorite, pierre de lune, argent sterling 925, cache-nœud hématite</p>
+            </div>
+            <div class="product-meta">
+              <span class="price">15&nbsp;€</span>
+              <span class="stone-tag">Perles 6 mm</span>
+            </div>
+          </article>
+          <article class="product-row" id="triple-protection">
+            <img src="assets/products/triple-protection-6mm.jpg" alt="Bracelet triple protection" width="400" height="400" />
+            <div>
+              <h3>Triple protection</h3>
+              <p>Œil de faucon, œil de tigre, tourmaline noire, cache-nœud hématite</p>
+            </div>
+            <div class="product-meta">
+              <span class="price">15&nbsp;€</span>
+              <span class="stone-tag">Perles 6 mm</span>
+            </div>
+          </article>
+          <article class="product-row" id="7-chakras">
+            <img src="assets/products/7-chakras-6mm.jpg" alt="Bracelet 7 chakras" width="400" height="400" />
+            <div>
+              <h3>7 chakras</h3>
+              <p>Tourmaline noire, pierre de soleil, œil de tigre, aventurine verte, apatite, lapis lazuli, améthyste</p>
+            </div>
+            <div class="product-meta">
+              <span class="price">20&nbsp;€</span>
+              <span class="stone-tag">Perles 6 mm</span>
+            </div>
+          </article>
+          <article class="product-row" id="amethyste-argent">
+            <img src="assets/products/amethyste-argent-4mm.jpg" alt="Bracelet améthyste" width="400" height="400" />
+            <div>
+              <h3>Améthyste &amp; argent 925</h3>
+              <p>Améthyste, perles argent sterling 925, cache-nœud hématite</p>
+            </div>
+            <div class="product-meta">
+              <span class="price">15&nbsp;€</span>
+              <span class="stone-tag">Perles 4 mm</span>
+            </div>
+          </article>
+          <article class="product-row" id="couple-lave-howlite">
+            <img src="assets/products/couple-lave-howlite.jpg" alt="Duo couple" width="400" height="400" />
+            <div>
+              <h3>Duo couple lave &amp; howlite</h3>
+              <p>Pierre de lave, howlite, cache-nœud hématite</p>
+            </div>
+            <div class="product-meta">
+              <span class="price">15&nbsp;€</span>
+              <span class="stone-tag">Perles 4 et 6 mm</span>
+            </div>
+          </article>
+          <article class="product-row" id="grenat">
+            <img src="assets/products/grenat-6mm.jpg" alt="Bracelet grenat" width="400" height="400" />
+            <div>
+              <h3>Grenat</h3>
+              <p>Grenat, acier inoxydable, cache-nœud hématite</p>
+            </div>
+            <div class="product-meta">
+              <span class="price">12&nbsp;€</span>
+              <span class="stone-tag">Perles 6 mm</span>
+            </div>
+          </article>
+          <article class="product-row" id="oeil-de-tigre-or">
+            <img src="assets/products/oeil-de-tigre-or-6mm.jpg" alt="Bracelet œil de tigre" width="400" height="400" />
+            <div>
+              <h3>Œil de tigre (or)</h3>
+              <p>Œil de tigre, acier inoxydable or, cache-nœud hématite</p>
+            </div>
+            <div class="product-meta">
+              <span class="price">12&nbsp;€</span>
+              <span class="stone-tag">Perles 6 mm</span>
+            </div>
+          </article>
+          <article class="product-row" id="aventurine-quartz-rose">
+            <img src="assets/products/aventurine-quartz-rose-4mm.jpg" alt="Bracelet aventurine quartz rose" width="400" height="400" />
+            <div>
+              <h3>Aventurine &amp; quartz rose</h3>
+              <p>Aventurine verte, quartz rose, cache-nœud acier inoxydable</p>
+            </div>
+            <div class="product-meta">
+              <span class="price">12&nbsp;€</span>
+              <span class="stone-tag">Perles 4 mm</span>
+            </div>
+          </article>
+          <article class="product-row" id="apatite-argent">
+            <img src="assets/products/apatite-argent-4mm.jpg" alt="Bracelet apatite" width="400" height="400" />
+            <div>
+              <h3>Apatite &amp; argent 925</h3>
+              <p>Apatite, argent sterling 925, cache-nœud hématite</p>
+            </div>
+            <div class="product-meta">
+              <span class="price">12&nbsp;€</span>
+              <span class="stone-tag">Perles 4 mm</span>
+            </div>
+          </article>
+          <article class="product-row" id="sodalite">
+            <img src="assets/products/sodalite-4mm.jpg" alt="Bracelet sodalite" width="400" height="400" />
+            <div>
+              <h3>Sodalite</h3>
+              <p>Sodalite, acier inoxydable</p>
+            </div>
+            <div class="product-meta">
+              <span class="price">12&nbsp;€</span>
+              <span class="stone-tag">Perles 4 mm</span>
+            </div>
+          </article>
+          <article class="product-row" id="rhodonite">
+            <img src="assets/products/rhodonite-4mm.jpg" alt="Bracelet rhodonite" width="400" height="400" />
+            <div>
+              <h3>Rhodonite</h3>
+              <p>Rhodonite, cache-nœud hématite</p>
+            </div>
+            <div class="product-meta">
+              <span class="price">8&nbsp;€</span>
+              <span class="stone-tag">Perles 4 mm</span>
+            </div>
+          </article>
+          <article class="product-row" id="apatite-howlite">
+            <img src="assets/products/apatite-howlite-4mm.jpg" alt="Bracelet apatite howlite" width="400" height="400" />
+            <div>
+              <h3>Apatite &amp; howlite</h3>
+              <p>Apatite, howlite, cache-nœud hématite</p>
+            </div>
+            <div class="product-meta">
+              <span class="price">8&nbsp;€</span>
+              <span class="stone-tag">Perles 4 mm</span>
+            </div>
+          </article>
+          <article class="product-row" id="lave-oeil-tigre">
+            <img src="assets/products/lave-oeil-de-tigre-6mm.jpg" alt="Bracelet lave œil de tigre" width="400" height="400" />
+            <div>
+              <h3>Pierre de lave &amp; œil de tigre</h3>
+              <p>Pierre de lave, œil de tigre, cache-nœud hématite</p>
+            </div>
+            <div class="product-meta">
+              <span class="price">12&nbsp;€</span>
+              <span class="stone-tag">Perles 6 mm</span>
+            </div>
+          </article>
+          <article class="product-row" id="lapis-cristal">
+            <img src="assets/products/lapis-cristal-4-6mm.jpg" alt="Bracelet lapis cristal" width="400" height="400" />
+            <div>
+              <h3>Lapis lazuli &amp; cristal de roche</h3>
+              <p>Lapis lazuli, cristal de roche, cache-nœud hématite</p>
+            </div>
+            <div class="product-meta">
+              <span class="price">12&nbsp;€</span>
+              <span class="stone-tag">Perles 4 et 6 mm</span>
+            </div>
+          </article>
+          <article class="product-row" id="amethyste-quartz-rose">
+            <img src="assets/products/amethyste-quartz-rose-6mm.jpg" alt="Bracelet améthyste quartz rose" width="400" height="400" />
+            <div>
+              <h3>Améthyste &amp; quartz rose</h3>
+              <p>Améthyste, quartz rose, cache-nœud hématite</p>
+            </div>
+            <div class="product-meta">
+              <span class="price">12&nbsp;€</span>
+              <span class="stone-tag">Perles 6 mm</span>
+            </div>
+          </article>
+          <article class="product-row" id="soleil-quartz">
+            <img src="assets/products/soleil-quartz-craquele.jpg" alt="Bracelet pierre de soleil" width="400" height="400" />
+            <div>
+              <h3>Pierre de soleil &amp; quartz craquelé</h3>
+              <p>Pierre de soleil, quartz craquelé, cache-nœud hématite</p>
+            </div>
+            <div class="product-meta">
+              <span class="price">12&nbsp;€</span>
+              <span class="stone-tag">Perles 4 et 6 mm</span>
+            </div>
+          </article>
+          <article class="product-row" id="howlite-argent">
+            <img src="assets/products/howlite-argent-4mm.jpg" alt="Bracelet howlite" width="400" height="400" />
+            <div>
+              <h3>Howlite &amp; argent 925</h3>
+              <p>Howlite, argent sterling 925, quartz craquelé</p>
+            </div>
+            <div class="product-meta">
+              <span class="price">12&nbsp;€</span>
+              <span class="stone-tag">Perles 4 mm</span>
+            </div>
+          </article>
+          <article class="product-row" id="jaspe-dalmatien">
+            <img src="assets/products/jaspe-dalmatien-6mm.jpg" alt="Bracelet jaspe dalmatien" width="400" height="400" />
+            <div>
+              <h3>Jaspe dalmatien</h3>
+              <p>Jaspe dalmatien</p>
+            </div>
+            <div class="product-meta">
+              <span class="price">8&nbsp;€</span>
+              <span class="stone-tag">Perles 6 mm</span>
+            </div>
+          </article>
+          <article class="product-row" id="agate-indienne">
+            <img src="assets/products/agate-indienne-4mm.jpg" alt="Bracelet agate indienne" width="400" height="400" />
+            <div>
+              <h3>Agate indienne</h3>
+              <p>Agate indienne</p>
+            </div>
+            <div class="product-meta">
+              <span class="price">8&nbsp;€</span>
+              <span class="stone-tag">Perles 4 mm</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="note reveal">
+          La lithothérapie ne remplace pas un avis médical. Les bijoux Lucie Créations sont avant tout
+          des pièces esthétiques, conçues pour le plaisir de les porter.
+        </p>
+        <div class="cta-group reveal" style="margin-top: 2rem">
+          <a class="btn btn-primary" href="contact.html">Commander une pièce</a>
+          <a class="btn btn-soft" href="pierres.html">Voir les pierres</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <p class="footer-brand">Lucie Créations</p>
+          <p class="footer-meta">60460 Blaincourt-lès-Précy · luciecreations60@gmail.com</p>
+        </div>
+        <nav class="footer-nav" aria-label="Pied de page">
+          <a href="bijoux.html">Bijoux</a>
+          <a href="pierres.html">Pierres</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <p class="footer-copy">Bijoux artisanaux · photos de l’atelier</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

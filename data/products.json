@@ -1,0 +1,159 @@
+[
+  {
+    "id": "labradorite-lune",
+    "name": "Labradorite & pierre de lune",
+    "size": "Perles 6 mm",
+    "price": 15,
+    "stones": "Labradorite, pierre de lune, argent sterling 925, cache-nœud hématite",
+    "image": "assets/products/labradorite-pierre-de-lune-6mm.jpg",
+    "featured": true
+  },
+  {
+    "id": "triple-protection",
+    "name": "Triple protection",
+    "size": "Perles 6 mm",
+    "price": 15,
+    "stones": "Œil de faucon, œil de tigre, tourmaline noire, cache-nœud hématite",
+    "image": "assets/products/triple-protection-6mm.jpg",
+    "featured": true
+  },
+  {
+    "id": "7-chakras",
+    "name": "7 chakras",
+    "size": "Perles 6 mm",
+    "price": 20,
+    "stones": "Tourmaline noire, pierre de soleil, œil de tigre, aventurine verte, apatite, lapis lazuli, améthyste",
+    "image": "assets/products/7-chakras-6mm.jpg",
+    "featured": true
+  },
+  {
+    "id": "amethyste-argent",
+    "name": "Améthyste & argent 925",
+    "size": "Perles 4 mm",
+    "price": 15,
+    "stones": "Améthyste, perles argent sterling 925, cache-nœud hématite",
+    "image": "assets/products/amethyste-argent-4mm.jpg",
+    "featured": true
+  },
+  {
+    "id": "couple-lave-howlite",
+    "name": "Duo couple lave & howlite",
+    "size": "Perles 4 et 6 mm",
+    "price": 15,
+    "stones": "Pierre de lave, howlite, cache-nœud hématite",
+    "image": "assets/products/couple-lave-howlite.jpg",
+    "featured": true
+  },
+  {
+    "id": "grenat",
+    "name": "Grenat",
+    "size": "Perles 6 mm",
+    "price": 12,
+    "stones": "Grenat, acier inoxydable, cache-nœud hématite",
+    "image": "assets/products/grenat-6mm.jpg"
+  },
+  {
+    "id": "oeil-de-tigre-or",
+    "name": "Œil de tigre (or)",
+    "size": "Perles 6 mm",
+    "price": 12,
+    "stones": "Œil de tigre, acier inoxydable or, cache-nœud hématite",
+    "image": "assets/products/oeil-de-tigre-or-6mm.jpg"
+  },
+  {
+    "id": "aventurine-quartz-rose",
+    "name": "Aventurine & quartz rose",
+    "size": "Perles 4 mm",
+    "price": 12,
+    "stones": "Aventurine verte, quartz rose, cache-nœud acier inoxydable",
+    "image": "assets/products/aventurine-quartz-rose-4mm.jpg"
+  },
+  {
+    "id": "apatite-argent",
+    "name": "Apatite & argent 925",
+    "size": "Perles 4 mm",
+    "price": 12,
+    "stones": "Apatite, argent sterling 925, cache-nœud hématite",
+    "image": "assets/products/apatite-argent-4mm.jpg"
+  },
+  {
+    "id": "sodalite",
+    "name": "Sodalite",
+    "size": "Perles 4 mm",
+    "price": 12,
+    "stones": "Sodalite, acier inoxydable",
+    "image": "assets/products/sodalite-4mm.jpg"
+  },
+  {
+    "id": "rhodonite",
+    "name": "Rhodonite",
+    "size": "Perles 4 mm",
+    "price": 8,
+    "stones": "Rhodonite, cache-nœud hématite",
+    "image": "assets/products/rhodonite-4mm.jpg"
+  },
+  {
+    "id": "apatite-howlite",
+    "name": "Apatite & howlite",
+    "size": "Perles 4 mm",
+    "price": 8,
+    "stones": "Apatite, howlite, cache-nœud hématite",
+    "image": "assets/products/apatite-howlite-4mm.jpg"
+  },
+  {
+    "id": "lave-oeil-tigre",
+    "name": "Pierre de lave & œil de tigre",
+    "size": "Perles 6 mm",
+    "price": 12,
+    "stones": "Pierre de lave, œil de tigre, cache-nœud hématite",
+    "image": "assets/products/lave-oeil-de-tigre-6mm.jpg"
+  },
+  {
+    "id": "lapis-cristal",
+    "name": "Lapis lazuli & cristal de roche",
+    "size": "Perles 4 et 6 mm",
+    "price": 12,
+    "stones": "Lapis lazuli, cristal de roche, cache-nœud hématite",
+    "image": "assets/products/lapis-cristal-4-6mm.jpg"
+  },
+  {
+    "id": "amethyste-quartz-rose",
+    "name": "Améthyste & quartz rose",
+    "size": "Perles 6 mm",
+    "price": 12,
+    "stones": "Améthyste, quartz rose, cache-nœud hématite",
+    "image": "assets/products/amethyste-quartz-rose-6mm.jpg"
+  },
+  {
+    "id": "soleil-quartz",
+    "name": "Pierre de soleil & quartz craquelé",
+    "size": "Perles 4 et 6 mm",
+    "price": 12,
+    "stones": "Pierre de soleil, quartz craquelé, cache-nœud hématite",
+    "image": "assets/products/soleil-quartz-craquele.jpg"
+  },
+  {
+    "id": "howlite-argent",
+    "name": "Howlite & argent 925",
+    "size": "Perles 4 mm",
+    "price": 12,
+    "stones": "Howlite, argent sterling 925, quartz craquelé",
+    "image": "assets/products/howlite-argent-4mm.jpg"
+  },
+  {
+    "id": "jaspe-dalmatien",
+    "name": "Jaspe dalmatien",
+    "size": "Perles 6 mm",
+    "price": 8,
+    "stones": "Jaspe dalmatien",
+    "image": "assets/products/jaspe-dalmatien-6mm.jpg"
+  },
+  {
+    "id": "agate-indienne",
+    "name": "Agate indienne",
+    "size": "Perles 4 mm",
+    "price": 8,
+    "stones": "Agate indienne",
+    "image": "assets/products/agate-indienne-4mm.jpg"
+  }
+]
