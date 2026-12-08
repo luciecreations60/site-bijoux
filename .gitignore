@@ -1,7 +1,9 @@
 node_modules/
 .chrome-capture-profile/
 _source-scan/
+_tools/
 screenshots/
+package.json
 package-lock.json
 *.log
 .DS_Store
