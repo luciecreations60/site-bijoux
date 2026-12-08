@@ -1,0 +1,162 @@
+[
+  {
+    "id": "labradorite",
+    "name": "Labradorite",
+    "virtues": ["Protection", "Énergie", "Sommeil"],
+    "qualities": "Pierre naturelle aux reflets bleutés et verts (labradorescence). Elle absorbe beaucoup les énergies environnantes.",
+    "benefits": "Elle a des propriétés protectrices sur le corps, que ce soit sur le système immunitaire ou sur le système digestif. Elle apporte un meilleur sommeil, plus de repos et de l'énergie. Elle protège de toute pensée ou émotion négative, toxique.",
+    "care": "Nettoyez-la régulièrement du fait qu'elle absorbe beaucoup les énergies négatives. Purifiez-la dans de l'eau distillée pendant une petite période."
+  },
+  {
+    "id": "pierre-de-lune",
+    "name": "Pierre de lune",
+    "virtues": ["Harmonie", "Introspection", "Confiance en soi"],
+    "qualities": "Pierre naturelle au voile nacré, douce et lumineuse. Souvent associée au féminin et à l'intuition.",
+    "benefits": "Elle soulage des douleurs, des problèmes d'estomac (par exemple les remontées gastriques), des crampes et douleurs menstruelles. Sur le plan mental, elle renforce la confiance en soi, l'estime de soi et réduit la timidité.",
+    "care": "Pour la recharger, placez la pierre sous les rayons lunaires pendant toute une nuit de pleine lune, ou sous les rayons du soleil pendant quelques heures."
+  },
+  {
+    "id": "amethyste",
+    "name": "Améthyste",
+    "virtues": ["Calme", "Sommeil", "Équilibre émotionnel"],
+    "qualities": "Pierre naturelle violette, translucide, très utilisée en lithothérapie pour apaiser l'esprit.",
+    "benefits": "Elle est utilisée contre le stress et l'anxiété. Une pierre qui équilibre les émotions et apaise l'esprit. Elle diffuse une énergie et des vibrations apaisantes qui permettent de retrouver un sommeil profond et réparateur.",
+    "care": "Rechargez-la à la lumière douce ou au clair de lune. Évitez une exposition trop longue au soleil intense qui peut atténuer sa couleur."
+  },
+  {
+    "id": "oeil-de-tigre",
+    "name": "Œil de tigre",
+    "virtues": ["Protection", "Réconfort", "Relaxation"],
+    "qualities": "Pierre naturelle chatoyante aux reflets dorés et bruns. Elle est dite protectrice.",
+    "benefits": "Elle est dite protectrice pour sa capacité à renforcer le système immunitaire. Elle soulage des émotions négatives comme le stress, la peur, la tension et surtout l'anxiété. Elle est bénéfique pour les yeux, favorise la relaxation et un meilleur confort visuel.",
+    "care": "Purifiez-la régulièrement. Elle aime la lumière : une recharge au soleil de courte durée lui convient."
+  },
+  {
+    "id": "oeil-de-faucon",
+    "name": "Œil de faucon",
+    "virtues": ["Protection", "Réconfort", "Concentration"],
+    "qualities": "Pierre naturelle aux reflets gris-bleutés, cousine de l'œil de tigre. Présente dans le bracelet triple protection.",
+    "benefits": "Elle aide à soulager les douleurs et tensions musculaires et à renforcer la vision. Elle améliore le système immunitaire et apaise les maux de tête ainsi que les problèmes de gorge. Elle apporte aussi une meilleure concentration et une meilleure mémoire.",
+    "care": "Nettoyage doux à l'eau claire, puis recharge au soleil ou à la lune selon votre usage."
+  },
+  {
+    "id": "tourmaline-noire",
+    "name": "Tourmaline noire",
+    "virtues": ["Harmonie", "Introspection", "Concentration"],
+    "qualities": "Pierre naturelle sombre, ancrante. Clé du bracelet 7 chakras et de la triple protection.",
+    "benefits": "Elle bloque et protège des ondes électromagnétiques, réduit les maux de tête, soulage les douleurs musculaires et fluidifie la circulation sanguine. Elle harmonise le corps et l'esprit, repousse les émotions négatives comme le stress ou la peur, et renforce la concentration.",
+    "care": "Rechargez-la grâce aux rayons solaires pendant quelques heures, ou enfouissez-la dans la terre une journée puis rincez-la."
+  },
+  {
+    "id": "hematite",
+    "name": "Hématite",
+    "virtues": ["Confiance", "Courage", "Ancrage"],
+    "qualities": "Pierre naturelle à l'éclat métallique. Utilisée en cache-nœud sur la plupart des bracelets Lucie Créations.",
+    "benefits": "Elle harmonise le corps et l'esprit, renforce la confiance en soi et apporte du courage. Elle donne de la force et garde un point d'appui au quotidien.",
+    "care": "Essuyez-la régulièrement. Évitez l'humidité prolongée qui peut ternir son éclat."
+  },
+  {
+    "id": "howlite",
+    "name": "Howlite",
+    "virtues": ["Sérénité", "Modération", "Douceur"],
+    "qualities": "Pierre naturelle blanche veinée de gris. Duo fréquent avec la pierre de lave.",
+    "benefits": "Elle agit positivement sur le système digestif et la circulation sanguine. Elle favorise la sérénité, la modération et un rapport plus doux au corps (ongles, cheveux, éclat de la peau).",
+    "care": "Rechargez-la avec un amas de quartz à proximité. Évitez le contact du sel avec la pierre."
+  },
+  {
+    "id": "grenat",
+    "name": "Grenat",
+    "virtues": ["Énergie", "Courage", "Stabilité"],
+    "qualities": "Pierre naturelle rouge profond. Souvent associée au chakra racine.",
+    "benefits": "Elle est le symbole d'énergie et de courage. Associée au chakra de la racine, elle apporte une meilleure énergie, de la stabilité et du dynamisme.",
+    "care": "Placez-la sous les rayons solaires environ 20 minutes (trop longtemps peut la détériorer), ou sous les rayons lunaires toute une nuit."
+  },
+  {
+    "id": "sodalite",
+    "name": "Sodalite",
+    "virtues": ["Communication", "Calme", "Tranquillité"],
+    "qualities": "Pierre naturelle bleue veinée de blanc. Belle en bracelet monochrome.",
+    "benefits": "Elle améliore la concentration et renforce les émotions de celui qui la porte. Elle favorise le calme, la tranquillité et une communication plus fluide.",
+    "care": "Rincez la pierre dans de l'eau distillée non salée. Vous pouvez l'enfouir dans la terre une journée pour la recharger."
+  },
+  {
+    "id": "rhodonite",
+    "name": "Rhodonite",
+    "virtues": ["Apaisement", "Protection émotionnelle", "Vitalité"],
+    "qualities": "Pierre naturelle rose à veines noires ou grises. Teinte douce et marquée.",
+    "benefits": "Elle renforce le système immunitaire, régule le rythme cardiaque et réduit le stress. Elle protège des énergies négatives comme l'angoisse, la peur, la jalousie et les émotions accumulées.",
+    "care": "Rechargez-la aux rayons solaires quelques heures. Rinçage court dans de l'eau distillée non salée."
+  },
+  {
+    "id": "aventurine-verte",
+    "name": "Aventurine verte",
+    "virtues": ["Chance", "Clarté", "Équilibre"],
+    "qualities": "Pierre naturelle verte, douce au toucher, souvent associée à l'ouverture et à la chance.",
+    "benefits": "Elle est considérée comme un symbole d'ouverture d'esprit, de chance et de fortune. Ses qualités purificatrices aident à équilibrer les chakras, à clarifier l'esprit et à améliorer la prise de décision.",
+    "care": "Nettoyage doux à l'eau claire, recharge à la lumière naturelle."
+  },
+  {
+    "id": "apatite",
+    "name": "Apatite",
+    "virtues": ["Communication", "Confiance en soi", "Équilibre"],
+    "qualities": "Pierre naturelle bleue-verte. Présente seule ou associée à l'howlite ou à l'argent 925.",
+    "benefits": "Pierre de communication : elle atténue les difficultés d'expression, favorise l'écoute et stimule la confiance en soi. Elle est aussi évoquée pour aider à réguler l'appétit.",
+    "care": "Purification douce, recharge au soleil ou à la lune selon l'intensité de couleur souhaitée."
+  },
+  {
+    "id": "lapis-lazuli",
+    "name": "Lapis lazuli",
+    "virtues": ["Apaisement", "Réparation", "Confiance en soi"],
+    "qualities": "Pierre naturelle d'un bleu profond, parfois ponctuée d'or. Présente dans le bracelet 7 chakras.",
+    "benefits": "Elle est apaisante et réparatrice. Elle peut favoriser la circulation, accompagner la cicatrisation et soulager certaines inflammations. Elle soutient aussi la concentration, la confiance et l'estime de soi.",
+    "care": "Rechargez-la sous les rayons du soleil pendant quelques heures."
+  },
+  {
+    "id": "pierre-de-soleil",
+    "name": "Pierre de soleil",
+    "virtues": ["Protection", "Réconfort", "Anti-stress"],
+    "qualities": "Pierre naturelle aux reflets orangés et scintillants. Elle aime la lumière.",
+    "benefits": "Elle apporte de nombreux bienfaits au corps, notamment sur le système digestif et le système immunitaire. Elle fluidifie la circulation sanguine et protège des énergies négatives intérieures.",
+    "care": "Rechargez-la grâce aux rayons solaires : elle apprécie et a besoin de beaucoup de soleil."
+  },
+  {
+    "id": "quartz-rose",
+    "name": "Quartz rose",
+    "virtues": ["Amour", "Douceur", "Acceptation de soi"],
+    "qualities": "Pierre naturelle rose poudré, symbole de douceur et d'amour.",
+    "benefits": "Elle reflète la douceur et l'amour. Elle est connue pour apaiser les blessures de cœur et aider à s'aimer et s'accepter tel que l'on est. On lui prête aussi un effet apaisant sur la peau.",
+    "care": "Recharge au clair de lune de préférence. Évitez le soleil trop fort qui peut pâloir sa teinte."
+  },
+  {
+    "id": "cristal-de-roche",
+    "name": "Cristal de roche",
+    "virtues": ["Purification", "Amplification", "Clarté"],
+    "qualities": "Pierre naturelle transparente et neutre. Elle s'associe avec presque toutes les autres pierres.",
+    "benefits": "Pierre de purification et d'amplification des énergies. Grâce à sa neutralité, elle équilibre et aligne les chakras, facilite la méditation et la clarté mentale.",
+    "care": "Rinçage à l'eau claire, recharge au soleil ou à la lune."
+  },
+  {
+    "id": "jaspe-dalmatien",
+    "name": "Jaspe dalmatien",
+    "virtues": ["Protection", "Harmonisation", "Sommeil"],
+    "qualities": "Pierre naturelle blanche ponctuée de noir, d'aspect tacheté.",
+    "benefits": "Elle possède un effet stimulant. Elle favorise la concentration et la communication, développe la résistance, chasse les angoisses et donne du courage. On l'associe aussi à une meilleure harmonisation et au sommeil.",
+    "care": "Nettoyage doux, recharge à la lumière naturelle."
+  },
+  {
+    "id": "agate-indienne",
+    "name": "Agate indienne",
+    "virtues": ["Guérison", "Anti-stress", "Apaisement"],
+    "qualities": "Pierre naturelle aux bandes de couleurs douces. Très utilisée pour l'équilibre émotionnel.",
+    "benefits": "Elle est associée au physique, à l'émotionnel et à la guérison spirituelle. Couramment utilisée pour soulager la tension émotionnelle, le stress et l'anxiété.",
+    "care": "Purification à l'eau douce, recharge soleil ou lune."
+  },
+  {
+    "id": "pierre-de-lave",
+    "name": "Pierre de lave",
+    "virtues": ["Ancrage", "Force", "Équilibre"],
+    "qualities": "Pierre naturelle poreuse, mate et volcanique. Souvent associée à l'howlite dans le duo couple.",
+    "benefits": "Elle apporte un ancrage fort et une présence minérale marquée. Sa texture poreuse en fait une pierre de contraste dans les compositions (lave & howlite, lave & œil de tigre).",
+    "care": "Nettoyez-la dans de l'eau tiède claire une dizaine de minutes. Un passage court dans du sel est possible, mais à éviter sur le long terme à cause de sa porosité."
+  }
+]
