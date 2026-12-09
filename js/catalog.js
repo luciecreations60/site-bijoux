@@ -18,7 +18,9 @@
 
   const renderTile = (p) => `
     <a class="collection-tile" href="bijoux.html#${p.id}">
-      <img src="${p.image}" alt="" width="800" height="800" loading="lazy" />
+      <div class="collection-tile-media">
+        <img src="${p.image}" alt="Bracelet ${p.name}" width="800" height="800" loading="lazy" />
+      </div>
       <div class="collection-tile-body">
         <h3>${p.name}</h3>
         <p>${p.price}&nbsp;€ · ${p.size}</p>

@@ -64,4 +64,97 @@
       }
     });
   }
+
+  /* Lightbox — clic pour agrandir (bracelet entier, sans crop) */
+  const lightboxSelectors = [
+    ".product-card-link img",
+    ".collection-tile-media img",
+    ".product-row img",
+    ".hero-media img",
+    ".split-visual img",
+  ].join(", ");
+
+  const ensureLightbox = () => {
+    let root = document.getElementById("lightbox");
+    if (root) return root;
+    root = document.createElement("div");
+    root.id = "lightbox";
+    root.className = "lightbox";
+    root.setAttribute("role", "dialog");
+    root.setAttribute("aria-modal", "true");
+    root.setAttribute("aria-label", "Aperçu photo");
+    root.hidden = true;
+    root.innerHTML = `
+      <div class="lightbox-dialog">
+        <button type="button" class="lightbox-close" aria-label="Fermer">×</button>
+        <img src="" alt="" />
+        <p class="lightbox-caption" hidden></p>
+      </div>`;
+    document.body.appendChild(root);
+    return root;
+  };
+
+  const lightbox = ensureLightbox();
+  const lightboxImg = lightbox.querySelector("img");
+  const lightboxCaption = lightbox.querySelector(".lightbox-caption");
+  const lightboxClose = lightbox.querySelector(".lightbox-close");
+  let lastFocus = null;
+
+  const openLightbox = (src, alt) => {
+    if (!src) return;
+    lastFocus = document.activeElement;
+    lightboxImg.src = src;
+    lightboxImg.alt = alt || "";
+    if (alt) {
+      lightboxCaption.textContent = alt;
+      lightboxCaption.hidden = false;
+    } else {
+      lightboxCaption.textContent = "";
+      lightboxCaption.hidden = true;
+    }
+    lightbox.hidden = false;
+    lightbox.classList.add("is-open");
+    document.body.style.overflow = "hidden";
+    lightboxClose.focus();
+  };
+
+  const closeLightbox = () => {
+    lightbox.classList.remove("is-open");
+    document.body.style.overflow = "";
+    window.setTimeout(() => {
+      if (!lightbox.classList.contains("is-open")) {
+        lightbox.hidden = true;
+        lightboxImg.removeAttribute("src");
+      }
+    }, 250);
+    if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
+  };
+
+  document.addEventListener("click", (e) => {
+    if (e.target.closest(".lightbox")) return;
+
+    const img = e.target.closest(lightboxSelectors);
+    if (img) {
+      e.preventDefault();
+      e.stopPropagation();
+      openLightbox(img.currentSrc || img.src, img.alt || "");
+      return;
+    }
+
+    /* Zone hero hors CTA → agrandir la photo */
+    if (e.target.closest(".hero") && !e.target.closest("a, button")) {
+      const heroImg = document.querySelector(".hero-media img");
+      if (heroImg) openLightbox(heroImg.currentSrc || heroImg.src, heroImg.alt || "");
+    }
+  });
+
+  lightbox.addEventListener("click", (e) => {
+    if (e.target === lightbox || e.target.closest(".lightbox-close")) closeLightbox();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && lightbox.classList.contains("is-open")) {
+      closeLightbox();
+    }
+  });
 })();

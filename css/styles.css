@@ -291,6 +291,7 @@ select {
 }
 
 .hero-content {
+  pointer-events: none;
   position: relative;
   z-index: 1;
   width: min(1180px, 100%);
@@ -334,6 +335,7 @@ select {
 }
 
 .hero .cta-group {
+  pointer-events: auto;
   animation: rise 1s var(--ease) 0.32s both;
 }
 
@@ -416,9 +418,10 @@ select {
 .split-visual img {
   width: 100%;
   height: 100%;
+  /* contain = bracelet entier ; fond ton fourrure = pas de bandes blanches */
   object-fit: contain;
   object-position: center;
-  background: var(--pearl-deep);
+  background: #f3f2ef;
   position: absolute;
   inset: 0;
 }
@@ -457,18 +460,18 @@ select {
   position: relative;
   aspect-ratio: 1 / 1;
   width: 100%;
-  background:
-    radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.55), transparent 62%),
-    linear-gradient(160deg, #e7ece8, #e4ddd2);
+  background: #f3f2ef;
   overflow: hidden;
 }
 
 .collection-tile-media img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  /* images déjà carrées : cover remplit sans letterbox ni coupe du bracelet */
+  object-fit: cover;
   object-position: center;
   transition: transform 1.1s var(--ease);
+  cursor: zoom-in;
 }
 
 .collection-tile:hover .collection-tile-media img {
@@ -514,10 +517,11 @@ select {
 .product-row img {
   width: 7.5rem;
   height: 7.5rem;
-  object-fit: contain;
+  object-fit: cover;
   object-position: center;
   border-radius: var(--radius);
-  background: var(--pearl-deep);
+  background: #f3f2ef;
+  cursor: zoom-in;
 }
 
 .product-gallery {
@@ -534,12 +538,13 @@ select {
 .product-card-link img {
   width: 100%;
   aspect-ratio: 1;
-  object-fit: contain;
+  object-fit: cover;
   object-position: center;
   border-radius: var(--radius);
-  background: var(--pearl-deep);
+  background: #f3f2ef;
   margin-bottom: 0.85rem;
   transition: transform 0.8s var(--ease);
+  cursor: zoom-in;
 }
 
 .product-card-link:hover img {
@@ -1021,4 +1026,77 @@ select {
     opacity: 1;
     transform: none;
   }
+}
+
+/* Lightbox — agrandir sans crop agressif (object-fit contain) */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: grid;
+  place-items: center;
+  padding: clamp(1rem, 4vw, 2.5rem);
+  background: rgba(18, 28, 26, 0.88);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s var(--ease), visibility 0.25s var(--ease);
+}
+
+.lightbox.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.lightbox-dialog {
+  position: relative;
+  max-width: min(92vw, 960px);
+  max-height: 90vh;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: #f3f2ef;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.lightbox-dialog img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 85vh;
+  object-fit: contain;
+  background: #f3f2ef;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.65rem;
+  z-index: 1;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(18, 28, 26, 0.72);
+  color: #fff;
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.lightbox-close:hover,
+.lightbox-close:focus-visible {
+  background: rgba(18, 28, 26, 0.92);
+}
+
+.lightbox-caption {
+  margin: 0;
+  padding: 0.75rem 1rem 1rem;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+  background: #f3f2ef;
+}
+
+.hero-media {
+  cursor: zoom-in;
 }
