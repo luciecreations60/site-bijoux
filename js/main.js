@@ -25,22 +25,36 @@
     });
   }
 
+  /* Reveal : visible dès le chargement si déjà dans le viewport (évite grille vide) */
   const reveals = document.querySelectorAll(".reveal");
+  const revealNow = (el) => el.classList.add("is-visible");
+  const inView = (el) => {
+    const r = el.getBoundingClientRect();
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    return r.top < vh * 0.98 && r.bottom > 0;
+  };
+
+  reveals.forEach((el) => {
+    if (inView(el)) revealNow(el);
+  });
+
   if ("IntersectionObserver" in window && reveals.length) {
     const io = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
+            revealNow(entry.target);
             io.unobserve(entry.target);
           }
         });
       },
-      { threshold: 0.16, rootMargin: "0px 0px -8% 0px" }
+      { threshold: 0.01, rootMargin: "40px 0px 40px 0px" }
     );
-    reveals.forEach((el) => io.observe(el));
+    reveals.forEach((el) => {
+      if (!el.classList.contains("is-visible")) io.observe(el);
+    });
   } else {
-    reveals.forEach((el) => el.classList.add("is-visible"));
+    reveals.forEach(revealNow);
   }
 
   const form = document.querySelector(".contact-form");
@@ -72,6 +86,8 @@
     ".product-row img",
     ".hero-media img",
     ".split-visual img",
+    ".stone-item-media img",
+    ".stone-fiche-media img",
   ].join(", ");
 
   const ensureLightbox = () => {
