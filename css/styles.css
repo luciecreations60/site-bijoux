@@ -465,10 +465,10 @@ select {
 }
 
 .collection-tile-media img {
+  display: block;
   width: 100%;
   height: 100%;
-  /* images déjà carrées : cover remplit sans letterbox ni coupe du bracelet */
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
   transition: transform 1.1s var(--ease);
   cursor: zoom-in;
@@ -515,9 +515,10 @@ select {
 }
 
 .product-row img {
+  display: block;
   width: 7.5rem;
   height: 7.5rem;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
   border-radius: var(--radius);
   background: #f3f2ef;
@@ -536,9 +537,13 @@ select {
 }
 
 .product-card-link img {
+  display: block;
   width: 100%;
-  aspect-ratio: 1;
-  object-fit: cover;
+  max-width: 100%;
+  /* annule height HTML (ex. height="800") qui cassait le carré → letterbox + crop */
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
   object-position: center;
   border-radius: var(--radius);
   background: #f3f2ef;
@@ -1091,10 +1096,11 @@ select {
 
 .lightbox-caption {
   margin: 0;
-  padding: 0.75rem 1rem 1rem;
+  padding: 0.65rem 1rem 0.85rem;
   font-size: 0.92rem;
   color: var(--ink-soft);
   background: #f3f2ef;
+  border-top: 1px solid rgba(26, 36, 34, 0.08);
 }
 
 .hero-media {
