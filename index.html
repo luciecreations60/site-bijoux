@@ -3,15 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Lucie Créations — Bijoux artisanaux en pierres naturelles</title>
+    <title>Lucie Créations — Bracelets en pierres naturelles dès 8 €</title>
     <meta
       name="description"
-      content="Bracelets artisanaux en pierres semi-précieuses, faits main à Blaincourt-lès-Précy. Lucie Créations."
+      content="Bracelets artisanaux en pierres naturelles, faits main à Blaincourt-lès-Précy. Collection dès 8 €, pièces sur mesure et visite à l’atelier."
     />
+    <meta property="og:title" content="Lucie Créations — Bracelets en pierres naturelles" />
+    <meta property="og:description" content="Bracelets faits main, dès 8 €. Commande simple, pièces sur mesure, atelier près de Blaincourt-lès-Précy." />
+    <meta property="og:image" content="https://luciecreations60.github.io/site-bijoux/assets/atelier/plateau-detail.jpg" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" as="image" href="assets/atelier/plateau-detail.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Outfit:wght@400;500;600&display=swap" />
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
-    <header class="site-header over-hero">
+    <header class="site-header">
       <div class="nav-inner">
         <a class="brand-mark" href="index.html">Lucie <span>Créations</span></a>
         <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">
@@ -19,151 +27,164 @@
         </button>
         <ul class="nav-links">
           <li><a href="index.html" aria-current="page">Accueil</a></li>
-          <li><a href="bijoux.html">Bijoux</a></li>
+          <li><a href="bijoux.html">Bracelets</a></li>
           <li><a href="pierres.html">Pierres</a></li>
           <li><a href="contact.html">Contact</a></li>
+          <li><a class="nav-cta" href="bijoux.html">Voir la collection</a></li>
         </ul>
       </div>
     </header>
 
     <main>
       <section class="hero">
-        <div class="hero-media" aria-hidden="true">
-          <img
-            src="assets/hero/bracelets-trio.jpg"
-            alt="Trio de bracelets Lucie Créations sur plateau Fleur de Vie"
-            width="1800"
-            height="1800"
-          />
-        </div>
-        <div class="hero-content">
-          <p class="brand-hero">Lucie <em>Créations</em></p>
-          <h1 class="hero-title">Des bijoux qui racontent votre lumière</h1>
-          <p class="hero-lead">
-            Bracelets en pierres naturelles, assemblés à la main près de Blaincourt-lès-Précy.
-          </p>
-          <div class="cta-group">
-            <a class="btn btn-primary" href="bijoux.html">Voir les bracelets</a>
-            <a class="btn btn-ghost" href="contact.html">Commander</a>
+        <div class="wrap hero-grid">
+          <div>
+            <p class="eyebrow">Atelier · Blaincourt-lès-Précy</p>
+            <h1>Des bracelets faits main, prêts à offrir.</h1>
+            <p class="lead">
+              Pierres naturelles, argent 925 ou acier, assemblés un à un. Choisissez une pièce
+              de la collection, ou demandez un bracelet sur mesure.
+            </p>
+            <p class="hero-price">Collection dès 8 € · pièces signatures jusqu’à 20 €</p>
+            <div class="cta-group">
+              <a class="btn btn-primary" href="bijoux.html">Voir les 19 bracelets</a>
+              <a class="btn btn-ghost" href="contact.html?piece=sur-mesure">Créer le mien</a>
+            </div>
           </div>
+          <div class="hero-visual">
+            <img
+              src="assets/atelier/plateau-detail.jpg"
+              alt="Bracelets Lucie Créations présentés sur une main"
+              width="1200"
+              height="1200"
+              decoding="async"
+              fetchpriority="high"
+            />
+            <div class="hero-badge">
+              <strong>Fait main</strong>
+              Photos réelles de l’atelier
+            </div>
+          </div>
+        </div>
+        <div class="wrap trust-strip">
+          <div class="trust-item"><strong>Dès 8 €</strong><span>Prix affichés, sans surprise</span></div>
+          <div class="trust-item"><strong>19 modèles</strong><span>Prêts à commander</span></div>
+          <div class="trust-item"><strong>Sur mesure</strong><span>Pierres, taille, finition</span></div>
+          <div class="trust-item"><strong>Atelier</strong><span>Visite sur rendez-vous</span></div>
         </div>
       </section>
 
       <section class="section">
-        <div class="split reveal">
-          <div class="split-copy">
-            <span class="eyebrow">L’atelier</span>
-            <h2>Fait main, pierre après pierre</h2>
-            <p>
-              Chaque bracelet est composé sur plateau de création : perles semi-précieuses,
-              argent 925 ou acier inoxydable, cache-nœud hématite. Des pièces réelles,
-              photographiées telles qu’elles sortent de l’atelier.
-            </p>
-            <a class="btn btn-soft" href="bijoux.html">Parcourir la sélection</a>
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Les plus demandés</p>
+              <h2>Choisissez une pièce, je m’occupe du reste.</h2>
+            </div>
+            <a class="btn btn-ghost" href="bijoux.html">Toute la collection</a>
           </div>
-          <div class="split-visual">
-            <img
-              src="assets/atelier/plateau-creation.jpg"
-              alt="Plateau de création Lucie Créations avec bracelets et perles"
-              width="1400"
-              height="1050"
-            />
+          <div class="product-grid" data-featured-grid></div>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 0">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Commander</p>
+              <h2>Trois étapes, sans boutique compliquée.</h2>
+            </div>
+          </div>
+          <div class="steps">
+            <article class="step">
+              <span class="step-num">1</span>
+              <h3>Vous choisissez</h3>
+              <p>Un bracelet de la collection, ou une création avec vos pierres et votre taille.</p>
+            </article>
+            <article class="step">
+              <span class="step-num">2</span>
+              <h3>Vous m’écrivez</h3>
+              <p>Le formulaire prépare la demande. Je confirme la disponibilité et le délai.</p>
+            </article>
+            <article class="step">
+              <span class="step-num">3</span>
+              <h3>Vous recevez</h3>
+              <p>Retrait à l’atelier, ou envoi selon ce que nous convenons ensemble.</p>
+            </article>
           </div>
         </div>
       </section>
 
       <section class="section" style="padding-top: 0">
-        <div class="section-head section-head-wide reveal">
-          <span class="eyebrow">Sélection</span>
-          <h2>Quelques pièces de l’atelier</h2>
-          <p>Photos et descriptions reprises de la collection Lucie Créations — bracelets en pierres naturelles, prêts à porter ou à offrir.</p>
-        </div>
-        <div class="collection-grid" data-featured-grid>
-          <a class="collection-tile reveal" href="bijoux.html#labradorite-lune">
-            <div class="collection-tile-media">
-              <img src="assets/products/labradorite-pierre-de-lune-6mm.jpg" alt="Bracelet labradorite et pierre de lune" width="800" height="800" />
-            </div>
-            <div class="collection-tile-body">
-              <h3>Labradorite &amp; pierre de lune</h3>
-              <p>15&nbsp;€ · Perles 6 mm</p>
-            </div>
-          </a>
-          <a class="collection-tile reveal" href="bijoux.html#triple-protection">
-            <div class="collection-tile-media">
-              <img src="assets/products/triple-protection-6mm.jpg" alt="Bracelet triple protection" width="800" height="800" />
-            </div>
-            <div class="collection-tile-body">
-              <h3>Triple protection</h3>
-              <p>15&nbsp;€ · Perles 6 mm</p>
-            </div>
-          </a>
-          <a class="collection-tile reveal" href="bijoux.html#7-chakras">
-            <div class="collection-tile-media">
-              <img src="assets/products/7-chakras-6mm.jpg" alt="Bracelet 7 chakras" width="800" height="800" />
-            </div>
-            <div class="collection-tile-body">
-              <h3>7 chakras</h3>
-              <p>20&nbsp;€ · Perles 6 mm</p>
-            </div>
-          </a>
-        </div>
-      </section>
-
-      <section class="band reveal">
-        <img
-          src="assets/atmosphere/plateau-perles.jpg"
-          alt=""
-          width="2000"
-          height="1125"
-        />
-        <div class="band-content">
-          <h2>Une pièce pour vous, ou pour offrir</h2>
-          <p>
-            Commande sur mesure, choix de pierres, finitions argent ou acier —
-            écrivez-moi, on compose ensemble.
-          </p>
-          <a class="btn btn-primary" href="contact.html">Prendre contact</a>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="split reverse reveal">
-          <div class="split-copy">
-            <span class="eyebrow">Pourquoi Lucie Créations</span>
-            <h2>Beauté minérale, geste artisanal</h2>
+        <div class="wrap split">
+          <img
+            src="assets/atelier/plateau-creation.jpg"
+            alt="Plateau de création avec bracelets et perles"
+            width="1400"
+            height="1050"
+            loading="lazy"
+            decoding="async"
+          />
+          <div>
+            <p class="eyebrow">L’atelier</p>
+            <h2>Chaque bracelet est composé à la main.</h2>
             <p>
-              Pas de production de masse : des associations de pierres pensées pour le toucher
-              et la lumière. Un bijou à porter longtemps, qui reste personnel.
+              Je travaille les perles une à une, avec un cache-nœud hématite et une finition
+              argent ou acier. Les photos du site sont celles des pièces réelles.
             </p>
-            <a class="btn btn-soft" href="pierres.html">Découvrir les pierres</a>
+            <div class="cta-group">
+              <a class="btn btn-primary" href="contact.html">Venir à l’atelier</a>
+              <a class="btn btn-ghost" href="pierres.html">Voir les pierres</a>
+            </div>
           </div>
-          <div class="split-visual">
-            <img
-              src="assets/atelier/plateau-detail.jpg"
-              alt="Détail de bracelets Lucie Créations"
-              width="1400"
-              height="1050"
-            />
+        </div>
+      </section>
+
+      <section class="band">
+        <div class="wrap split">
+          <div>
+            <p class="eyebrow" style="color: #e4c48a">Cadeau ou pièce unique</p>
+            <h2>Un bracelet pour vous, ou pour quelqu’un.</h2>
+            <p>
+              Indiquez l’occasion, le tour de poignet et les couleurs aimées. Je vous propose
+              une composition, avec le prix avant de commencer.
+            </p>
+            <a class="btn btn-gold" href="contact.html?piece=sur-mesure">Demander un bracelet sur mesure</a>
           </div>
+          <img
+            src="assets/hero/bracelets-trio.jpg"
+            alt="Trois bracelets Lucie Créations sur un plateau"
+            width="1200"
+            height="1200"
+            loading="lazy"
+            decoding="async"
+          />
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div class="footer-inner">
+      <div class="wrap footer-inner">
         <div>
           <p class="footer-brand">Lucie Créations</p>
           <p class="footer-meta">60460 Blaincourt-lès-Précy · luciecreations60@gmail.com</p>
         </div>
         <nav class="footer-nav" aria-label="Pied de page">
-          <a href="bijoux.html">Bijoux</a>
+          <a href="bijoux.html">Bracelets</a>
           <a href="pierres.html">Pierres</a>
           <a href="contact.html">Contact</a>
+          <a href="mentions.html">Mentions</a>
         </nav>
-        <p class="footer-copy">Bijoux artisanaux · photos de l’atelier</p>
+        <p class="footer-copy">Bijoux artisanaux en pierres naturelles</p>
       </div>
     </footer>
 
+    <div class="mobile-bar">
+      <a class="btn btn-ghost" href="bijoux.html">Collection</a>
+      <a class="btn btn-primary" href="contact.html">Commander</a>
+    </div>
+
     <script src="js/main.js"></script>
+    <script src="js/shop.js"></script>
   </body>
 </html>
