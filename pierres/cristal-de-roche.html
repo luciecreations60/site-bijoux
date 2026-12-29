@@ -5,10 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Cristal de roche — Lucie Créations</title>
     <meta name="description" content="Cristal de roche : couleur, usage en bijoux et notes sobres — atelier Lucie Créations." />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="../css/styles.css" />
   </head>
   <body>
-    <header class="site-header solid">
+    
+    <header class="site-header">
       <div class="nav-inner">
         <a class="brand-mark" href="../index.html">Lucie <span>Créations</span></a>
         <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">
@@ -16,15 +18,16 @@
         </button>
         <ul class="nav-links">
           <li><a href="../index.html">Accueil</a></li>
-          <li><a href="../bijoux.html">Bijoux</a></li>
+          <li><a href="../bijoux.html">Bracelets</a></li>
           <li><a href="../pierres.html" aria-current="page">Pierres</a></li>
           <li><a href="../contact.html">Contact</a></li>
+          <li><a class="nav-cta" href="../contact.html">Commander</a></li>
         </ul>
       </div>
     </header>
 
     <main>
-      <section class="section page-hero">
+      <section class="page-hero"><div class="wrap">
         <p class="eyebrow"><a href="../pierres.html">← Toutes les pierres</a></p>
         <div class="stone-fiche reveal is-visible">
           <div class="stone-fiche-media">
@@ -36,9 +39,9 @@
             <p class="virtue-row"><span class="virtue-chip">Clarté</span><span class="virtue-chip">Neutralité</span><span class="virtue-chip">Lumière</span></p>
           </div>
         </div>
+      </div>
       </section>
-
-      <section class="section stone-detail reveal is-visible" style="padding-top: 0">
+      <section class="section"><div class="wrap">
         <article class="detail-block">
           <h2>Aspect &amp; usage en bijoux</h2>
           <p>Quartz incolore et transparent. Sert souvent d’accent lumineux dans les compositions.</p>
@@ -57,25 +60,32 @@
         </p>
         <div class="cta-group" style="margin-top: 2rem">
           <a class="btn btn-primary" href="../bijoux.html">Voir les bracelets</a>
-          <a class="btn btn-soft" href="../contact.html">Demander cette pierre</a>
+          <a class="btn btn-ghost" href="../contact.html">Demander cette pierre</a>
         </div>
+      </div>
       </section>
     </main>
 
+    
     <footer class="site-footer">
-      <div class="footer-inner">
+      <div class="wrap footer-inner">
         <div>
           <p class="footer-brand">Lucie Créations</p>
           <p class="footer-meta">60460 Blaincourt-lès-Précy · luciecreations60@gmail.com</p>
         </div>
         <nav class="footer-nav" aria-label="Pied de page">
-          <a href="../bijoux.html">Bijoux</a>
+          <a href="../bijoux.html">Bracelets</a>
           <a href="../pierres.html">Pierres</a>
           <a href="../contact.html">Contact</a>
+          <a href="../mentions.html">Mentions</a>
         </nav>
-        <p class="footer-copy">Bijoux artisanaux · pierres naturelles</p>
+        <p class="footer-copy">Bijoux artisanaux en pierres naturelles</p>
       </div>
     </footer>
+    <div class="mobile-bar">
+      <a class="btn btn-ghost" href="../bijoux.html">Collection</a>
+      <a class="btn btn-primary" href="../contact.html">Commander</a>
+    </div>
     <script src="../js/main.js"></script>
   </body>
 </html>

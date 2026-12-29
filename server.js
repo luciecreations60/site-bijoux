@@ -13,6 +13,7 @@ const types = {
   ".jpeg": "image/jpeg",
   ".svg": "image/svg+xml",
   ".webp": "image/webp",
+  ".json": "application/json; charset=utf-8",
 };
 
 http

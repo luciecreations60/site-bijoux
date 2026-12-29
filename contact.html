@@ -3,15 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Contact — Lucie Créations</title>
+    <title>Commander — Lucie Créations</title>
     <meta
       name="description"
-      content="Commander un bracelet Lucie Créations ou venir à l’atelier à Blaincourt-lès-Précy."
+      content="Commander un bracelet Lucie Créations, demander une pièce sur mesure ou visiter l’atelier à Blaincourt-lès-Précy."
     />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="css/styles.css" />
   </head>
-  <body>
-    <header class="site-header solid">
+  <body class="page-contact">
+    <header class="site-header">
       <div class="nav-inner">
         <a class="brand-mark" href="index.html">Lucie <span>Créations</span></a>
         <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">
@@ -19,58 +20,50 @@
         </button>
         <ul class="nav-links">
           <li><a href="index.html">Accueil</a></li>
-          <li><a href="bijoux.html">Bijoux</a></li>
+          <li><a href="bijoux.html">Bracelets</a></li>
           <li><a href="pierres.html">Pierres</a></li>
           <li><a href="contact.html" aria-current="page">Contact</a></li>
+          <li><a class="nav-cta" href="bijoux.html">Collection</a></li>
         </ul>
       </div>
     </header>
 
     <main>
-      <section class="section page-hero">
-        <div class="section-head reveal">
-          <span class="eyebrow">Parlons-en</span>
-          <h1>Commande, visite ou simple question</h1>
+      <section class="page-hero">
+        <div class="wrap">
+          <p class="eyebrow">Commande</p>
+          <h1>Dites-moi quel bracelet vous plaît.</h1>
           <p>
-            Écrivez-moi pour une pièce du catalogue ou un assemblage sur mesure.
-            Vous pouvez aussi passer à l’atelier aux horaires indiqués.
+            Je confirme la disponibilité, le délai et le prix avant toute préparation.
+            Vous pouvez aussi écrire directement à
+            <a href="mailto:luciecreations60@gmail.com">luciecreations60@gmail.com</a>.
           </p>
         </div>
       </section>
 
-      <section class="section" style="padding-top: 0">
-        <div class="contact-layout">
-          <div class="contact-details reveal">
+      <section class="section">
+        <div class="wrap contact-layout">
+          <aside class="contact-card">
             <div class="detail">
               <h3>Email</h3>
-              <p>
-                <a href="mailto:luciecreations60@gmail.com">luciecreations60@gmail.com</a>
-              </p>
+              <p><a href="mailto:luciecreations60@gmail.com">luciecreations60@gmail.com</a></p>
             </div>
             <div class="detail">
-              <h3>Adresse</h3>
+              <h3>Atelier</h3>
               <p>60460 Blaincourt-lès-Précy</p>
             </div>
             <div class="detail">
-              <h3>Horaires de visite</h3>
+              <h3>Visites</h3>
               <p>Lundi – vendredi · 18 h – 21 h</p>
               <p>Samedi – dimanche · 10 h – 18 h</p>
             </div>
             <div class="detail">
               <h3>Sur mesure</h3>
-              <p>
-                Précisez pierres, taille de bracelet (si non ajusté), finition argent ou acier,
-                et l’occasion. Réponse sous quelques jours.
-              </p>
+              <p>Pierres, tour de poignet, finition argent ou acier, et l’occasion. Je réponds sous quelques jours.</p>
             </div>
-          </div>
+          </aside>
 
-          <form
-            class="contact-form reveal"
-            action="mailto:luciecreations60@gmail.com"
-            method="post"
-            enctype="text/plain"
-          >
+          <form class="contact-form" data-order-form>
             <div class="form-row">
               <div class="field">
                 <label for="name">Nom</label>
@@ -82,6 +75,10 @@
               </div>
             </div>
             <div class="field">
+              <label for="phone">Téléphone <span style="font-weight:400;color:var(--ink-soft)">(facultatif)</span></label>
+              <input id="phone" name="Telephone" type="tel" autocomplete="tel" />
+            </div>
+            <div class="field">
               <label for="interest">Je souhaite</label>
               <select id="interest" name="Souhait">
                 <option>Commander un bracelet du catalogue</option>
@@ -91,39 +88,50 @@
               </select>
             </div>
             <div class="field">
+              <label for="piece">Bracelet</label>
+              <select id="piece" name="Piece">
+                <option value="">Je ne sais pas encore</option>
+                <option value="sur-mesure">Création sur mesure</option>
+              </select>
+            </div>
+            <div class="field">
               <label for="message">Message</label>
               <textarea
                 id="message"
                 name="Message"
-                placeholder="Indiquez le nom du bracelet, les pierres ou le créneau souhaité…"
+                placeholder="Tour de poignet, occasion, délai souhaité…"
                 required
               ></textarea>
             </div>
-            <button class="btn btn-primary" type="submit">Envoyer le message</button>
-            <p class="form-note">
-              L’envoi ouvre votre messagerie vers luciecreations60@gmail.com.
-              Vous pouvez aussi écrire directement à cette adresse.
-            </p>
+            <button class="btn btn-primary" type="submit">Envoyer ma demande</button>
+            <p class="form-status" data-form-status></p>
           </form>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div class="footer-inner">
+      <div class="wrap footer-inner">
         <div>
           <p class="footer-brand">Lucie Créations</p>
           <p class="footer-meta">60460 Blaincourt-lès-Précy · luciecreations60@gmail.com</p>
         </div>
         <nav class="footer-nav" aria-label="Pied de page">
-          <a href="bijoux.html">Bijoux</a>
+          <a href="bijoux.html">Bracelets</a>
           <a href="pierres.html">Pierres</a>
           <a href="contact.html">Contact</a>
+          <a href="mentions.html">Mentions</a>
         </nav>
-        <p class="footer-copy">Bijoux artisanaux · photos de l’atelier</p>
+        <p class="footer-copy">Bijoux artisanaux en pierres naturelles</p>
       </div>
     </footer>
 
+    <div class="mobile-bar">
+      <a class="btn btn-ghost" href="bijoux.html">Collection</a>
+      <a class="btn btn-primary" href="contact.html">Commander</a>
+    </div>
+
     <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
   </body>
 </html>

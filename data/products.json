@@ -6,7 +6,10 @@
     "price": 15,
     "stones": "Labradorite, pierre de lune, argent sterling 925, cache-nœud hématite",
     "image": "assets/products/labradorite-pierre-de-lune-6mm.jpg",
-    "featured": true
+    "featured": true,
+    "finish": "argent",
+    "tags": ["cadeau", "lumiere"],
+    "pitch": "Des reflets qui changent avec la lumière, montés avec de l’argent 925. Une pièce douce, facile à offrir."
   },
   {
     "id": "triple-protection",
@@ -15,7 +18,10 @@
     "price": 15,
     "stones": "Œil de faucon, œil de tigre, tourmaline noire, cache-nœud hématite",
     "image": "assets/products/triple-protection-6mm.jpg",
-    "featured": true
+    "featured": true,
+    "finish": "mixte",
+    "tags": ["sombre", "cadeau"],
+    "pitch": "Trois pierres sombres et dorées, pour un bracelet sobre qui se porte au quotidien."
   },
   {
     "id": "7-chakras",
@@ -24,7 +30,10 @@
     "price": 20,
     "stones": "Tourmaline noire, pierre de soleil, œil de tigre, aventurine verte, apatite, lapis lazuli, améthyste",
     "image": "assets/products/7-chakras-6mm.jpg",
-    "featured": true
+    "featured": true,
+    "finish": "mixte",
+    "tags": ["couleur", "cadeau"],
+    "pitch": "Sept couleurs réunies sur un seul bracelet. La pièce la plus vive de l’atelier, à 20 €."
   },
   {
     "id": "amethyste-argent",
@@ -33,7 +42,10 @@
     "price": 15,
     "stones": "Améthyste, perles argent sterling 925, cache-nœud hématite",
     "image": "assets/products/amethyste-argent-4mm.jpg",
-    "featured": true
+    "featured": true,
+    "finish": "argent",
+    "tags": ["argent", "cadeau"],
+    "pitch": "Le violet de l’améthyste alterné avec l’argent 925. Fin, lumineux, facile à superposer."
   },
   {
     "id": "couple-lave-howlite",
@@ -42,7 +54,10 @@
     "price": 15,
     "stones": "Pierre de lave, howlite, cache-nœud hématite",
     "image": "assets/products/couple-lave-howlite.jpg",
-    "featured": true
+    "featured": true,
+    "finish": "mixte",
+    "tags": ["couple", "cadeau"],
+    "pitch": "Deux bracelets assortis, l’un sombre, l’autre clair. Une idée cadeau à porter à deux."
   },
   {
     "id": "grenat",
@@ -50,15 +65,22 @@
     "size": "Perles 6 mm",
     "price": 12,
     "stones": "Grenat, acier inoxydable, cache-nœud hématite",
-    "image": "assets/products/grenat-6mm.jpg"
+    "image": "assets/products/grenat-6mm.jpg",
+    "featured": true,
+    "finish": "acier",
+    "tags": ["sombre"],
+    "pitch": "Un rouge profond, monté sur acier. Simple, élégant, à 12 €."
   },
   {
     "id": "oeil-de-tigre-or",
-    "name": "Œil de tigre (or)",
+    "name": "Œil de tigre doré",
     "size": "Perles 6 mm",
     "price": 12,
     "stones": "Œil de tigre, acier inoxydable or, cache-nœud hématite",
-    "image": "assets/products/oeil-de-tigre-or-6mm.jpg"
+    "image": "assets/products/oeil-de-tigre-or-6mm.jpg",
+    "finish": "acier",
+    "tags": ["dore"],
+    "pitch": "Les bandes dorées de l’œil de tigre, relevées de perles acier or."
   },
   {
     "id": "aventurine-quartz-rose",
@@ -66,7 +88,10 @@
     "size": "Perles 4 mm",
     "price": 12,
     "stones": "Aventurine verte, quartz rose, cache-nœud acier inoxydable",
-    "image": "assets/products/aventurine-quartz-rose-4mm.jpg"
+    "image": "assets/products/aventurine-quartz-rose-4mm.jpg",
+    "finish": "acier",
+    "tags": ["couleur", "cadeau"],
+    "pitch": "Vert tendre et rose poudré. Un bracelet léger, agréable à offrir."
   },
   {
     "id": "apatite-argent",
@@ -74,7 +99,10 @@
     "size": "Perles 4 mm",
     "price": 12,
     "stones": "Apatite, argent sterling 925, cache-nœud hématite",
-    "image": "assets/products/apatite-argent-4mm.jpg"
+    "image": "assets/products/apatite-argent-4mm.jpg",
+    "finish": "argent",
+    "tags": ["argent"],
+    "pitch": "Un bleu-vert franc, ponctué d’argent 925. Discret et lumineux."
   },
   {
     "id": "sodalite",
@@ -82,7 +110,10 @@
     "size": "Perles 4 mm",
     "price": 12,
     "stones": "Sodalite, acier inoxydable",
-    "image": "assets/products/sodalite-4mm.jpg"
+    "image": "assets/products/sodalite-4mm.jpg",
+    "finish": "acier",
+    "tags": ["sombre"],
+    "pitch": "Un bleu nuit veiné de blanc, monté sur acier inoxydable."
   },
   {
     "id": "rhodonite",
@@ -90,7 +121,10 @@
     "size": "Perles 4 mm",
     "price": 8,
     "stones": "Rhodonite, cache-nœud hématite",
-    "image": "assets/products/rhodonite-4mm.jpg"
+    "image": "assets/products/rhodonite-4mm.jpg",
+    "finish": "mixte",
+    "tags": ["petit-prix", "cadeau"],
+    "pitch": "Rose marbré, petit prix. Un premier bracelet, ou un cadeau simple."
   },
   {
     "id": "apatite-howlite",
@@ -98,7 +132,10 @@
     "size": "Perles 4 mm",
     "price": 8,
     "stones": "Apatite, howlite, cache-nœud hématite",
-    "image": "assets/products/apatite-howlite-4mm.jpg"
+    "image": "assets/products/apatite-howlite-4mm.jpg",
+    "finish": "mixte",
+    "tags": ["petit-prix", "couleur"],
+    "pitch": "Bleu-vert et blanc, en petites perles. Léger, à 8 €."
   },
   {
     "id": "lave-oeil-tigre",
@@ -106,7 +143,10 @@
     "size": "Perles 6 mm",
     "price": 12,
     "stones": "Pierre de lave, œil de tigre, cache-nœud hématite",
-    "image": "assets/products/lave-oeil-de-tigre-6mm.jpg"
+    "image": "assets/products/lave-oeil-de-tigre-6mm.jpg",
+    "finish": "mixte",
+    "tags": ["sombre"],
+    "pitch": "Le mat de la lave et l’éclat de l’œil de tigre. Un contraste net au poignet."
   },
   {
     "id": "lapis-cristal",
@@ -114,7 +154,10 @@
     "size": "Perles 4 et 6 mm",
     "price": 12,
     "stones": "Lapis lazuli, cristal de roche, cache-nœud hématite",
-    "image": "assets/products/lapis-cristal-4-6mm.jpg"
+    "image": "assets/products/lapis-cristal-4-6mm.jpg",
+    "finish": "mixte",
+    "tags": ["couleur"],
+    "pitch": "Bleu profond et cristal transparent. Une pièce claire, facile à porter."
   },
   {
     "id": "amethyste-quartz-rose",
@@ -122,7 +165,10 @@
     "size": "Perles 6 mm",
     "price": 12,
     "stones": "Améthyste, quartz rose, cache-nœud hématite",
-    "image": "assets/products/amethyste-quartz-rose-6mm.jpg"
+    "image": "assets/products/amethyste-quartz-rose-6mm.jpg",
+    "finish": "mixte",
+    "tags": ["couleur", "cadeau"],
+    "pitch": "Violet et rose, deux pierres douces réunies. Un cadeau sûr."
   },
   {
     "id": "soleil-quartz",
@@ -130,7 +176,10 @@
     "size": "Perles 4 et 6 mm",
     "price": 12,
     "stones": "Pierre de soleil, quartz craquelé, cache-nœud hématite",
-    "image": "assets/products/soleil-quartz-craquele.jpg"
+    "image": "assets/products/soleil-quartz-craquele.jpg",
+    "finish": "mixte",
+    "tags": ["lumiere"],
+    "pitch": "Des éclats chauds et un quartz lumineux. Un bracelet qui accroche la lumière."
   },
   {
     "id": "howlite-argent",
@@ -138,7 +187,10 @@
     "size": "Perles 4 mm",
     "price": 12,
     "stones": "Howlite, argent sterling 925, quartz craquelé",
-    "image": "assets/products/howlite-argent-4mm.jpg"
+    "image": "assets/products/howlite-argent-4mm.jpg",
+    "finish": "argent",
+    "tags": ["argent"],
+    "pitch": "Blanc veiné, argent 925 et quartz craquelé. Clair, net, facile à assortir."
   },
   {
     "id": "jaspe-dalmatien",
@@ -146,7 +198,10 @@
     "size": "Perles 6 mm",
     "price": 8,
     "stones": "Jaspe dalmatien",
-    "image": "assets/products/jaspe-dalmatien-6mm.jpg"
+    "image": "assets/products/jaspe-dalmatien-6mm.jpg",
+    "finish": "mixte",
+    "tags": ["petit-prix"],
+    "pitch": "Crème tacheté de noir. Un bracelet joyeux, à petit prix."
   },
   {
     "id": "agate-indienne",
@@ -154,6 +209,9 @@
     "size": "Perles 4 mm",
     "price": 8,
     "stones": "Agate indienne",
-    "image": "assets/products/agate-indienne-4mm.jpg"
+    "image": "assets/products/agate-indienne-4mm.jpg",
+    "finish": "mixte",
+    "tags": ["petit-prix"],
+    "pitch": "Des bandes de couleurs douces. Simple, naturel, à 8 €."
   }
 ]
