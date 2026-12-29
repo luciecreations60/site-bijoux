@@ -59,6 +59,9 @@ for (const product of products) {
     <title>${product.name} — ${product.price} € · Lucie Créations</title>
     <meta name="description" content="${product.pitch} ${product.stones}." />
     <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Outfit:wght@400;500;600&display=swap" />
     <link rel="stylesheet" href="../css/styles.css" />
   </head>
   <body>
@@ -66,7 +69,7 @@ for (const product of products) {
     <main>
       <section class="wrap product-layout">
         <div class="product-photo">
-          <img data-zoom src="../${product.image}" alt="Bracelet ${product.name}" width="1000" height="1000" />
+          <img data-zoom src="../${product.image}" alt="Bracelet ${product.name}" width="1000" height="1000" decoding="async" fetchpriority="high" />
         </div>
         <div class="product-copy">
           <p class="eyebrow"><a href="../bijoux.html">← Collection</a></p>
@@ -115,6 +118,9 @@ const pierresHtml = `<!DOCTYPE html>
     <title>Pierres naturelles — Lucie Créations</title>
     <meta name="description" content="Les pierres utilisées dans les bracelets Lucie Créations : couleurs, associations et fiches simples." />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Outfit:wght@400;500;600&display=swap" />
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
@@ -141,7 +147,7 @@ const pierresHtml = `<!DOCTYPE html>
             <p>Selon la pièce, les perles sont séparées par de l’argent sterling 925 ou de l’acier, parfois doré. Le cache-nœud est souvent en hématite.</p>
             <a class="btn btn-primary" href="bijoux.html">Voir les bracelets</a>
           </div>
-          <img src="assets/products/apatite-argent-4mm.jpg" alt="Bracelet avec perles argent 925" width="1200" height="1200" />
+          <img src="assets/products/apatite-argent-4mm-card.jpg" alt="Bracelet avec perles argent 925" width="640" height="640" loading="lazy" decoding="async" />
         </div>
       </section>
     </main>
@@ -156,7 +162,7 @@ const stoneDir = path.join(root, "pierres");
 for (const file of fs.readdirSync(stoneDir).filter((name) => name.endsWith(".html"))) {
   const filePath = path.join(stoneDir, file);
   let html = fs.readFileSync(filePath, "utf8");
-  html = html.replace(/<link rel="stylesheet" href="\.\.\/css\/styles.css" \/>/, `<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />\n    <link rel="stylesheet" href="../css/styles.css" />`);
+  html = html.replace(/<link rel="stylesheet" href="\.\.\/css\/styles.css" \/>/, `<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />\n    <link rel="preconnect" href="https://fonts.googleapis.com" />\n    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />\n    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Outfit:wght@400;500;600&display=swap" />\n    <link rel="stylesheet" href="../css/styles.css" />`);
   html = html.replace(/<header class="site-header[\s\S]*?<\/header>/, header("../", "pierres"));
   html = html.replace(/<footer class="site-footer">[\s\S]*?<\/footer>/, footer("../"));
   html = html.replace(/<div class="stone-fiche-media">/, `<div class="stone-fiche-media">`);

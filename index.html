@@ -12,6 +12,10 @@
     <meta property="og:description" content="Bracelets faits main, dès 8 €. Commande simple, pièces sur mesure, atelier près de Blaincourt-lès-Précy." />
     <meta property="og:image" content="https://luciecreations60.github.io/site-bijoux/assets/atelier/plateau-detail.jpg" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" as="image" href="assets/atelier/plateau-detail.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Outfit:wght@400;500;600&display=swap" />
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
@@ -53,6 +57,8 @@
               alt="Bracelets Lucie Créations présentés sur une main"
               width="1200"
               height="1200"
+              decoding="async"
+              fetchpriority="high"
             />
             <div class="hero-badge">
               <strong>Fait main</strong>
@@ -116,6 +122,8 @@
             alt="Plateau de création avec bracelets et perles"
             width="1400"
             height="1050"
+            loading="lazy"
+            decoding="async"
           />
           <div>
             <p class="eyebrow">L’atelier</p>
@@ -148,6 +156,8 @@
             alt="Trois bracelets Lucie Créations sur un plateau"
             width="1200"
             height="1200"
+            loading="lazy"
+            decoding="async"
           />
         </div>
       </section>

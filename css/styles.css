@@ -1,7 +1,5 @@
 /* Lucie Créations — boutique bracelets */
 
-@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Outfit:wght@300;400;500;600&display=swap");
-
 :root {
   --paper: #f6f0e7;
   --paper-2: #efe6d8;
@@ -27,7 +25,7 @@
 }
 
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: auto;
 }
 
 body {
@@ -70,8 +68,7 @@ select {
   height: var(--nav-h);
   display: flex;
   align-items: center;
-  background: rgba(246, 240, 231, 0.92);
-  backdrop-filter: blur(14px);
+  background: var(--paper);
   border-bottom: 1px solid var(--line);
 }
 
@@ -862,7 +859,7 @@ select {
     bottom: 0;
     z-index: 50;
     padding: 0.7rem 0.9rem calc(0.7rem + env(safe-area-inset-bottom));
-    background: rgba(246, 240, 231, 0.96);
+    background: var(--paper);
     border-top: 1px solid var(--line);
   }
 }

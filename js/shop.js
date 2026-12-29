@@ -7,7 +7,7 @@
   const card = (product, prefix = "") => `
     <article class="product-card">
       <a href="${prefix}bracelets/${product.id}.html">
-        <img src="${prefix}${product.image}" alt="Bracelet ${product.name}" width="800" height="800" loading="lazy" />
+        <img src="${prefix}${product.image.replace(/\.jpg$/, "-card.jpg")}" alt="Bracelet ${product.name}" width="640" height="640" loading="lazy" decoding="async" />
       </a>
       <div class="product-card-body">
         <h3><a href="${prefix}bracelets/${product.id}.html">${product.name}</a></h3>
